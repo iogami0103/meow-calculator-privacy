@@ -1,10 +1,10 @@
 # プライバシーポリシー
 
-**最終更新日: 2026年2月14日**
+**最終更新日: 2026年12月15日**
 
 ## はじめに
 
-Meow Calculator（にゃん電卓）（以下「本アプリ」）は、ユーザーのプライバシーを尊重します。本プライバシーポリシーは、本アプリがどのような情報を収集し、どのように使用するかを説明します。
+Meow Calculator（ネコ電卓）（以下「本アプリ」）は、ユーザーのプライバシーを尊重します。本プライバシーポリシーは、本アプリがどのような情報を収集し、どのように使用するかを説明します。
 
 ## 収集する情報
 
@@ -16,7 +16,7 @@ Meow Calculator（にゃん電卓）（以下「本アプリ」）は、ユー�
 - デバイス情報（デバイスモデル、OSバージョン）
 - 広告識別子（IDFA）
 - IPアドレス
-- アプリの使用状況
+- アプリや広告の操作、IPからの推定地域、クラッシュ・性能・診断情報
 
 ### 3. アプリ内課金情報
 アプリ内課金（広告削除機能）の購入情報は、Appleによって管理され、本アプリの開発者には共有されません。
@@ -24,7 +24,7 @@ Meow Calculator（にゃん電卓）（以下「本アプリ」）は、ユー�
 ## 情報の使用目的
 
 収集された情報は、以下の目的で使用されます：
-- パーソナライズされた広告の表示
+- 広告の表示（1.0.7では子ども向け設定を使用し、広告のパーソナライズを無効化）、不正防止
 - アプリの改善と最適化
 
 ## 第三者サービス
@@ -37,7 +37,7 @@ Meow Calculator（にゃん電卓）（以下「本アプリ」）は、ユー�
 
 ## データの保存と保護
 
-本アプリは、計算履歴とテーマ設定をデバイス上にローカル保存します。これらのデータは、インターネット経由で送信されることはありません。
+本アプリは、計算履歴とテーマ設定をデバイス上にローカル保存します。計算履歴と設定は開発者に送信されません。1.0.7では、手動で書き出したバックアップは選択した保存先で管理・削除してください。クラウド保存時はそのサービスの規約が適用されます。追加画像の取得時にはGoogleの配信先にIPアドレスと対象ファイルの情報が届きます。
 
 ## トラッキングの管理
 
@@ -53,13 +53,13 @@ iOS 14.5以降では、App Tracking Transparency（ATT）により、トラッ�
 
 ## お問い合わせ
 
-プライバシーに関するご質問がある場合は、App Store Connectのサポートページからお問い合わせください。
+プライバシーに関するご質問がある場合は、[サポート窓口](mailto:tatsuya.asano.apps@gmail.com)までお問い合わせください。
 
 ---
 
 # Privacy Policy
 
-**Last Updated: February 14, 2026**
+**Last Updated: December 15, 2026**
 
 ## Introduction
 
@@ -75,7 +75,7 @@ The App uses Google AdMob to display advertisements. AdMob may collect:
 - Device information (model, OS version)
 - Advertising identifier (IDFA)
 - IP address
-- App usage data
+- App and ad interactions, approximate location derived from IP, crash reports, performance and other diagnostics
 
 ### 3. In-App Purchase Information
 In-app purchase information (ad removal feature) is managed by Apple and not shared with the developer.
@@ -83,7 +83,7 @@ In-app purchase information (ad removal feature) is managed by Apple and not sha
 ## How We Use Information
 
 Collected information is used for:
-- Displaying personalized advertisements
+- Serving ads and preventing fraud. Version 1.0.7 disables ad personalization and uses child-directed treatment.
 - Improving and optimizing the app
 
 ## Third-Party Services
@@ -96,7 +96,7 @@ Ad delivery service. See AdMob's privacy policy:
 
 ## Data Storage and Security
 
-The App stores calculation history and theme settings locally on your device. This data is never transmitted over the internet.
+The App stores calculation history and theme settings locally on your device. The developer does not receive your calculations or settings. In 1.0.7, you control where you export and delete backup files. Cloud providers process files under their own terms. Google receives your IP address and requested file details when you download additional images.
 
 ## Managing Tracking
 
@@ -112,4 +112,4 @@ This Privacy Policy may be updated without notice. Updates will be posted on thi
 
 ## Contact
 
-For privacy questions, please contact us through the App Store Connect support page.
+For privacy questions, please contact us at [our support address](mailto:tatsuya.asano.apps@gmail.com).
